@@ -1,0 +1,12 @@
+{
+  "schema_version": "agentbga.experiment.v1",
+  "experiment_id": "random-splendor-duel",
+  "mode": "duel",
+  "games": ["splendor"],
+  "competitors": [
+    {"id": "alice", "player": {"name": "Alice", "backend": "random"}},
+    {"id": "bob", "player": {"name": "Bob", "backend": "random"}}
+  ],
+  "schedule": {"seeds": [42]},
+  "results": {"emit_every": 1}
+}
