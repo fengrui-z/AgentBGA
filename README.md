@@ -13,7 +13,7 @@
   <a href="#inspect-a-match">Replay &amp; audit</a>
 </p>
 
-Play against a model in **10 strategy games**, compare two agents on the same
+Play against a model in **11 strategy games**, compare two agents on the same
 opening, or test whether an agent learns across a series. Run matches from the
 CLI or join a local browser table. Each player sees only what the rules allow for
 their seat.
@@ -74,6 +74,7 @@ Use the ID with `--game`. Run `./agentbga games list` for the full registry or
 
 | Game | CLI ID | Players | Status | Included rules |
 | --- | --- | :---: | --- | --- |
+| Kamea | `kamea` | 2 | CLI | 7×7, Last Stand |
 | Splendor | `splendor` | 2–4 | Playable | Classic base game |
 | Century: Spice Road | `century_spice_road` | 2–5 | Playable | Base game |
 | 7 Wonders | `seven_wonders` | 3–7 | Playable | Second Edition, Day and Night |
@@ -88,7 +89,12 @@ Use the ID with `--game`. Run `./agentbga games list` for the full registry or
 Ark Nova uses mechanics-only card data and the [English rulebook v1.2](https://www.feuerland-spiele.de/fileadmin/game/Arche_Nova/Arche_Nova_Rules_EN_Low_2022_01.pdf).
 Add `--map map-a` to `run` or `match create` to try the preview.
 
-All ten games have a browser table. **Harmonies** and **Ark Nova** support solo
+Kamea is available through the CLI and agent interface. Try
+`./agentbga run --game kamea --players 2 --controllers random,random --seed 42`
+and verify the saved match with `./agentbga match verify MATCH_ID`. Each piece moves
+according to its tile. The tool exposes source-destination pairs such as `a1-d4`.
+
+The other ten games have a browser table. **Harmonies** and **Ark Nova** support solo
 play. Beta implementations are still undergoing validation. See the
 [game guide](docs/usage.md#games) for setup examples, variants, and exclusions.
 
