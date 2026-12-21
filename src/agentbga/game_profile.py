@@ -513,6 +513,15 @@ CARCASSONNE_PROFILE = GameProfile(
 )
 
 _PROFILES: dict[str, GameProfile] = {
+    "kamea": GameProfile(
+        game_id="kamea", game_name="Kamea", total_expected_turns=60,
+        endgame_score_threshold=1, resource_categories={}, engine_component_name="tiles",
+        scoring_dimensions=["win"], action_meta_types={"move": META_SETUP},
+        observation_schema={"board": "spatial", "players": "opponents", "rules": "meta"},
+        turn_structure="single_action", hidden_info_types=[], has_spatial=True,
+        spatial_summary_method="grid", has_card_abilities=False, ability_summary_depth="none",
+        early_strategy="", mid_strategy="", late_strategy="",
+    ),
     "splendor": SPLENDOR_PROFILE,
     "azul": AZUL_PROFILE,
     "ark_nova": ARK_NOVA_PROFILE,

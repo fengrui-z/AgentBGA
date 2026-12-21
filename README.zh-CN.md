@@ -14,7 +14,7 @@
 </p>
 
 与 AI 智能体玩策略桌游、观看智能体对战，并回放它们的决策。
-AgentBGA 提供十款确定性游戏引擎、本地浏览器牌桌，以及用于比较模型、
+AgentBGA 提供十一款确定性游戏引擎、本地浏览器牌桌，以及用于比较模型、
 智能体运行框架（harness）和记忆策略的命令行工具。
 
 ## 本地游玩
@@ -64,7 +64,7 @@ Node.js 用于构建前端，构建完成后由 Python 提供页面。
 
 ## 支持的游戏
 
-十款游戏均提供浏览器牌桌和可设置随机种子的 CLI 引擎。
+Kamea 支持命令行与智能体接口，其余十款游戏还提供浏览器牌桌。
 “可玩测试版”表示实现仍在持续验证。评测时请留意具体规则范围。
 CLI 的 `--game` 使用下表中的游戏 ID。
 
@@ -76,6 +76,7 @@ CLI 的 `--game` 使用下表中的游戏 ID。
 | 花砖 / Azul | `azul` | 2–4 | 可玩测试版 | 彩色墙面基础版 |
 | 伯明翰 / Brass: Birmingham | `brass_birmingham` | 2–4 | 可玩测试版 | 运河与铁路两个时代 |
 | 勃艮第城堡 / The Castles of Burgundy | `castles_of_burgundy` | 2–4 | 可玩测试版 | 2019 基础版，共用 1 号领地 |
+| Kamea | `kamea` | 2 | CLI | 7×7，背水一战 |
 | 香料之路 / Century: Spice Road | `century_spice_road` | 2–5 | 可玩 | 基础版 |
 | 方舟动物园 / Ark Nova | `ark_nova` | 1–4 | 已发布 | 基础版 Map 0，可选 Map A 预览版 |
 | 七大奇迹 / 7 Wonders | `seven_wonders` | 3–7 | 可玩 | 第二版基础规则，日/夜奇迹 |
