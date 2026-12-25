@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/pages.yml"
-      - "web/**"
+      - ".github/redirect/**"
   workflow_dispatch:
 
 permissions:
@@ -20,31 +20,19 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: web
     steps:
       - name: Checkout
         uses: actions/checkout@v7
-      - name: Set up Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: "22.13.0"
-          cache: npm
-          cache-dependency-path: web/package-lock.json
-      - name: Install dependencies
-        run: npm ci
-      - name: Build static site
-        env:
-          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
-          NEXT_PUBLIC_PAGES_RESULTS: "true"
-        run: npm run build
-      - name: Verify benchmark results are excluded
-        run: test ! -e dist/client/results
+      - name: Prepare redirects for the former Pages site
+        run: |
+          mkdir public
+          for page in index arena 404; do
+            cp .github/redirect/index.html "public/$page.html"
+          done
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          path: web/dist/client
+          path: public
 
   deploy:
     environment:
