@@ -224,3 +224,20 @@ CI 命令见 [PR 检查配置](.github/workflows/pr-checks.yml)。
 
 AgentBGA 代码采用 [MIT 许可证](LICENSE)。游戏内容使用机制数据和原创图形表示，
 不打包出版商美术或逐字规则文本。内容来源与许可证见[第三方声明](THIRD_PARTY_NOTICES.md)。
+
+## 引用
+
+如果你觉得这项工作对你有帮助，欢迎引用[我们的论文](https://arxiv.org/abs/2610.35773)。
+
+```bibtex
+@misc{zhang2026unifiedarenallmagents,
+  title = {A Unified Arena for LLM Agents across Diverse Eurogame},
+  author = {Fengrui Zhang and Xiang Li and Ruomeng Ding and Jiayi Yuan and
+            Yuchen Huang and Zhaoyang Han and Xiaoliang Wang and Daoyuan Chen and Yaliang Li},
+  year = {2026},
+  eprint = {2610.35773},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  url = {https://arxiv.org/abs/2610.35773}
+}
+```

@@ -281,3 +281,20 @@ PYTHONPATH=src python3 -m unittest discover -s tests
 AgentBGA is an independent research project distributed under the [MIT License](LICENSE).
 It is unaffiliated with Board Game Arena and the game publishers. Game content uses mechanical data and
 original graphics. See [third-party notices](THIRD_PARTY_NOTICES.md) for game data sources and licenses.
+
+## Citation
+
+If you find this work helpful, please consider citing [our paper](https://arxiv.org/abs/2610.35773).
+
+```bibtex
+@misc{zhang2026unifiedarenallmagents,
+  title = {A Unified Arena for LLM Agents across Diverse Eurogame},
+  author = {Fengrui Zhang and Xiang Li and Ruomeng Ding and Jiayi Yuan and
+            Yuchen Huang and Zhaoyang Han and Xiaoliang Wang and Daoyuan Chen and Yaliang Li},
+  year = {2026},
+  eprint = {2610.35773},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  url = {https://arxiv.org/abs/2610.35773}
+}
+```
